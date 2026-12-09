@@ -1,0 +1,34 @@
+.header-grid {
+    display: grid;
+    grid-template-columns: repeat(12, [col-start] 1fr);
+    gap: 15px;
+}
+
+.header-grid > * {
+    border: 1px solid black;
+}
+
+.header-grid .image {
+    grid-column: col-start / 4;
+    grid-row: 1 / 8;
+}
+
+.header-grid .title {
+    grid-column: 4 / 13;
+    grid-row: auto / span 2;
+}
+
+.header-grid .desc {
+    grid-column: 4 / 13;
+    grid-row: auto / span 3;
+}
+
+.header-grid .contacts {
+    grid-column: 4 / 13;
+    grid-row: auto / span 2;
+}
+
+body {
+    background-color:  #303033;
+    margin: 0;
+}

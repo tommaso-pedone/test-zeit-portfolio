@@ -1,31 +1,39 @@
-.header-grid {
+.intro {
     display: grid;
     grid-template-columns: repeat(12, [col-start] 1fr);
     gap: 15px;
 }
 
-.header-grid > * {
+.intro.intro--positioning {
+    width: 50%;
+    margin: auto;
+}
+
+.intro > * {
     border: 1px solid black;
 }
 
-.header-grid .image {
+.intro .image {
     grid-column: col-start / 4;
     grid-row: 1 / 8;
 }
 
-.header-grid .title {
+.intro .title {
     grid-column: 4 / 13;
     grid-row: auto / span 2;
+    width: 50%;
 }
 
-.header-grid .desc {
+.intro .desc {
     grid-column: 4 / 13;
     grid-row: auto / span 3;
+    width: 50%;
 }
 
-.header-grid .contacts {
+.intro .contacts {
     grid-column: 4 / 13;
     grid-row: auto / span 2;
+    width: 50%
 }
 
 body {
